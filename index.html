@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgroTech CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class', // or 'media'
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#3B82F6', // blue-500
+              'primary-hover': '#2563EB', // blue-600
+              'agro-green': '#22c55e',
+              'agro-green-light': '#f0fdf4',
+              'agro-text': '#16a34a',
+              'agro-text-hover': '#15803d',
+              'agro-exit': '#ef4444',
+              'agro-exit-light': '#fee2e2',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @media print {
+        body {
+          background-color: white !important;
+        }
+        .no-print {
+          display: none !important;
+        }
+        main {
+          padding: 0 !important;
+          overflow: visible !important;
+          background: none !important;
+        }
+        #printable-content {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          box-shadow: none !important;
+          border: none !important;
+          margin: 0;
+          padding: 2rem;
+          background-color: white !important;
+        }
+        /* Ensure text is black for printing */
+        * {
+            color: black !important;
+        }
+        .dark\\:bg-gray-800, .dark\\:bg-gray-700\/50, .dark\\:bg-gray-800\/50 {
+          background-color: white !important;
+        }
+        .dark\\:border-gray-700, .dark\\:border-gray-600 {
+            border-color: #e5e7eb !important; /* gray-200 */
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
